@@ -1,0 +1,6 @@
+Java is a programming language
+Python is popular for data science
+Java runs on the JVM
+JavaScript is used for web development
+Java is object-oriented
+C++ is a compiled language
